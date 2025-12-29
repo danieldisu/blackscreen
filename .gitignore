@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift / Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcodeproj/
+*.xcworkspace/
+.swiftpm/
+.build/
+Packages/
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# Binaries / Artifacts
+black-screen
+*.dSYM/
+
+# Logs
+*.log
+
